@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: Highlights From Hacking Steam
 categories: security
 ---

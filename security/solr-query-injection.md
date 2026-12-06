@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: Solr Query Injection
 categories: security
 ---

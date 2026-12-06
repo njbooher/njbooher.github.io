@@ -1,4 +1,21 @@
 title: Nick Booher
-description: Nick Booher
 google_analytics:
-theme: jekyll-theme-cayman
+remote_theme: jekyll/minima@4de3223
+plugins:
+- jekyll-remote-theme
+minima:
+  nav_pages:
+    - index.md
+    - science.md
+    - security.md
+  social_links:
+    - icon: linkedin
+      url: https://www.linkedin.com/in/njbooher
+      title: LinkedIn
+    - icon: github
+      url: https://github.com/njbooher
+      title: GitHub
+    - icon: flickr
+      url: https://www.flickr.com/photos/njbooher/
+      title: Flickr
+  hide_site_feed_link: true

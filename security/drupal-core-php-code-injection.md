@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: Drupal Core PHP Code Injection
 categories: security
 ---

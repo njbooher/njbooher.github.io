@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: Cloudflare Workers IP Spoofing
 categories: security
 ---
